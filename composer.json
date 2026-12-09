@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-analytics-ds",
   "description": "Design-system screens of symfony-analytics: the audience of the site over a period, for its administrator",
-  "version": "5.0.13",
+  "version": "5.0.14",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -21,7 +21,7 @@
     "wexample/symfony-charts-ds": ">=10.0.0",
     "wexample/symfony-design-system": ">=56.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.2.0"
+    "wexample/symfony-loader": ">=31.3.0"
   },
   "repositories": [
     {
