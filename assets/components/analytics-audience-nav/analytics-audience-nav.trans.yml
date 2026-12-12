@@ -14,7 +14,7 @@ zh:
   label: 受众
   humans: 人
   robots: 机器人
-  all: 所有
+  all: 全部
 
 ar:
   label: الجمهور
@@ -24,9 +24,9 @@ ar:
 
 hi:
   label: दर्शक
-  humans: लोग
+  humans: मनुष्य
   robots: रोबोट
-  all: 'सब कुछ'
+  all: सब
 
 he:
   label: קהל
@@ -38,17 +38,17 @@ fa:
   label: مخاطب
   humans: افراد
   robots: روبات‌ها
-  all: 'همه چیز'
+  all: همه
 
 ur:
   label: ناظرین
   humans: لوگ
   robots: روبوٹس
-  all: 'سب کچھ'
+  all: سب
 
 ja:
   label: オーディエンス
-  humans: 人間
+  humans: 人
   robots: ロボット
   all: すべて
 
@@ -56,19 +56,19 @@ ko:
   label: 청중
   humans: 사람들
   robots: 로봇
-  all: '모든 것'
+  all: 모두
 
 bn:
   label: দর্শক
   humans: মানুষ
   robots: রোবট
-  all: সবকিছু
+  all: সব
 
 th:
   label: กลุ่มเป้าหมาย
   humans: ผู้คน
   robots: หุ่นยนต์
-  all: ทุกอย่าง
+  all: ทั้งหมด
 
 de:
   label: Zielgruppe
@@ -78,7 +78,7 @@ de:
 
 fi:
   label: Kohdeyleisö
-  humans: Ihmiset
+  humans: Ihmisiä
   robots: Robotit
   all: Kaikki
 
@@ -116,19 +116,19 @@ tr:
   label: 'Hedef Kitle'
   humans: İnsanlar
   robots: Robotlar
-  all: 'Her Şey'
+  all: Hepsi
 
 vi:
   label: 'Khán giả'
   humans: Người
   robots: Robot
-  all: 'Mọi thứ'
+  all: 'Tất cả'
 
 id:
   label: Audiens
   humans: Orang
   robots: Robot
-  all: Segalanya
+  all: Semua
 
 nl:
   label: Publiek

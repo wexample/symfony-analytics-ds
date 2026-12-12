@@ -25,50 +25,50 @@ fr:
 zh:
   dimension:
     route: 路线或工具
-    client: 呼叫者
+    client: 来电者
     status: 状态
     cache: 缓存
   anonymous: 匿名
   cache:
-    hit: 从缓存中回答
+    hit: 从缓存提供
     miss: 计算后缓存
-    none: 未缓存
+    none: 不在缓存中
 
 ar:
   dimension:
-    route: 'مسار أو أداة'
+    route: 'طريق أو أداة'
     client: المتصل
     status: الحالة
     cache: 'ذاكرة التخزين المؤقت'
   anonymous: مجهول
   cache:
-    hit: 'تم الرد من ذاكرة التخزين المؤقت'
-    miss: 'تم الحساب ثم التخزين المؤقت'
-    none: 'لم يتم التخزين المؤقت'
+    hit: 'تمت الخدمة من الذاكرة المؤقتة'
+    miss: 'تم الحساب ثم تخزينه في الذاكرة المؤقتة'
+    none: 'خارج الذاكرة المؤقتة'
 
 hi:
   dimension:
     route: 'मार्ग या उपकरण'
-    client: कॉलर
+    client: 'कॉल करने वाला'
     status: स्थिति
     cache: कैश
   anonymous: गुमनाम
   cache:
-    hit: 'कैश से उत्तर दिया गया'
-    miss: 'गणना की गई, फिर कैश की गई'
-    none: 'कैश नहीं किया गया'
+    hit: 'कैश से सेवा की गई'
+    miss: 'गणना की गई, फिर कैश में रखी गई'
+    none: 'कैश से बाहर'
 
 he:
   dimension:
-    route: 'מסלול או כלי'
-    client: מטלפן
+    route: 'נתיב או כלי'
+    client: מזמין
     status: סטטוס
     cache: מטמון
   anonymous: אנונימי
   cache:
-    hit: 'נענה מהמטמון'
-    miss: 'חישוב, ואז נשמר במטמון'
-    none: 'לא נשמר במטמון'
+    hit: 'שירות מהמטמון'
+    miss: 'מחושב, ואז נשמר במטמון'
+    none: 'מחוץ למטמון'
 
 fa:
   dimension:
@@ -78,9 +78,9 @@ fa:
     cache: کش
   anonymous: ناشناس
   cache:
-    hit: 'از کش پاسخ داده شد'
-    miss: 'محاسبه شده و سپس در کش ذخیره شد'
-    none: 'ذخیره نشده است'
+    hit: 'از کش ارائه شده'
+    miss: 'محاسبه شده و سپس در کش قرار داده شده'
+    none: 'خارج از کش'
 
 ur:
   dimension:
@@ -90,9 +90,9 @@ ur:
     cache: کیچ
   anonymous: نامعلوم
   cache:
-    hit: 'کیچ سے جواب دیا گیا'
-    miss: 'حساب کیا گیا، پھر کیچ کیا گیا'
-    none: 'کیچ نہیں کیا گیا'
+    hit: 'کیچ سے فراہم کیا گیا'
+    miss: 'حساب کتاب کیا گیا، پھر کیچ میں رکھا گیا'
+    none: 'کیچ سے باہر'
 
 ja:
   dimension:
@@ -102,9 +102,9 @@ ja:
     cache: キャッシュ
   anonymous: 匿名
   cache:
-    hit: キャッシュからの応答
-    miss: 計算され、その後キャッシュされた
-    none: キャッシュされていません
+    hit: キャッシュから提供
+    miss: 計算されてからキャッシュ
+    none: キャッシュ外
 
 ko:
   dimension:
@@ -114,21 +114,21 @@ ko:
     cache: 캐시
   anonymous: 익명
   cache:
-    hit: '캐시에서 응답됨'
-    miss: '계산 후 캐시됨'
-    none: '캐시되지 않음'
+    hit: '캐시에서 제공됨'
+    miss: '계산 후 캐시에 저장됨'
+    none: '캐시 없음'
 
 bn:
   dimension:
     route: 'রুট বা টুল'
-    client: কলার
-    status: স্ট্যাটাস
+    client: কলকারী
+    status: স্থিতি
     cache: ক্যাশ
-  anonymous: অ্যানোনিমাস
+  anonymous: অজ্ঞাত
   cache:
-    hit: 'ক্যাশ থেকে উত্তর দেওয়া হয়েছে'
-    miss: 'গণনা করা হয়েছে, তারপর ক্যাশ করা হয়েছে'
-    none: 'ক্যাশ করা হয়নি'
+    hit: 'ক্যাশ থেকে সেবা করা হয়েছে'
+    miss: 'গণনা করা হয়েছে, তারপর ক্যাশে রাখা হয়েছে'
+    none: 'ক্যাশের বাইরে'
 
 th:
   dimension:
@@ -138,9 +138,9 @@ th:
     cache: แคช
   anonymous: ไม่ระบุชื่อ
   cache:
-    hit: ตอบกลับจากแคช
-    miss: คำนวณแล้วจึงแคช
-    none: ไม่แคช
+    hit: ให้บริการจากแคช
+    miss: คำนวณแล้วจึงเก็บในแคช
+    none: นอกแคช
 
 de:
   dimension:
@@ -150,9 +150,9 @@ de:
     cache: Cache
   anonymous: Anonym
   cache:
-    hit: 'Aus dem Cache beantwortet'
+    hit: 'Aus dem Cache bereitgestellt'
     miss: 'Berechnet und dann im Cache gespeichert'
-    none: 'Nicht im Cache gespeichert'
+    none: 'Nicht im Cache'
 
 fi:
   dimension:
@@ -162,45 +162,45 @@ fi:
     cache: Välimuisti
   anonymous: Anonyymi
   cache:
-    hit: 'Vastattu välimuistista'
+    hit: 'Palveltu välimuistista'
     miss: 'Laskettiin ja tallennettiin välimuistiin'
     none: 'Ei välimuistissa'
 
 ru:
   dimension:
     route: 'Маршрут или инструмент'
-    client: Звонящий
+    client: Звонивший
     status: Статус
     cache: Кэш
   anonymous: Анонимный
   cache:
-    hit: 'Ответ из кэша'
-    miss: 'Вычислено, затем кэшировано'
-    none: 'Не кэшировано'
+    hit: 'Выдано из кэша'
+    miss: 'Посчитано, затем сохранено в кэше'
+    none: 'Не в кэше'
 
 pl:
   dimension:
     route: 'Trasa lub narzędzie'
-    client: 'Osoba dzwoniąca'
+    client: Dzwoniący
     status: Status
     cache: Cache
   anonymous: Anonimowy
   cache:
-    hit: 'Odpowiedziano z pamięci podręcznej'
+    hit: 'Podane z pamięci podręcznej'
     miss: 'Obliczone, a następnie zapisane w pamięci podręcznej'
-    none: 'Nie zapisano w pamięci podręcznej'
+    none: 'Poza pamięcią podręczną'
 
 es:
   dimension:
     route: 'Ruta o herramienta'
-    client: Llamante
+    client: Llamador
     status: Estado
     cache: Caché
   anonymous: Anónimo
   cache:
-    hit: 'Respondido desde la caché'
-    miss: 'Computado, luego almacenado en caché'
-    none: 'No almacenado en caché'
+    hit: 'Servido desde la caché'
+    miss: 'Calculado y luego almacenado en caché'
+    none: 'Fuera de caché'
 
 it:
   dimension:
@@ -210,9 +210,9 @@ it:
     cache: Cache
   anonymous: Anonimo
   cache:
-    hit: 'Risposto dalla cache'
-    miss: 'Calcolato, poi memorizzato'
-    none: 'Non memorizzato'
+    hit: 'Servito dalla cache'
+    miss: 'Calcolato e poi memorizzato nella cache'
+    none: 'Fuori cache'
 
 pt_BR:
   dimension:
@@ -222,54 +222,54 @@ pt_BR:
     cache: Cache
   anonymous: Anônimo
   cache:
-    hit: 'Respondido do cache'
-    miss: 'Computado, então armazenado em cache'
-    none: 'Não armazenado em cache'
+    hit: 'Servido a partir do cache'
+    miss: 'Calculado e depois armazenado em cache'
+    none: 'Fora do cache'
 
 tr:
   dimension:
     route: 'Rota veya araç'
-    client: Arayan
+    client: Araştıran
     status: Durum
     cache: Önbellek
   anonymous: Anonim
   cache:
-    hit: 'Önbellekten yanıtlandı'
-    miss: 'Hesaplandı, ardından önbelleğe alındı'
-    none: 'Önbelleğe alınmadı'
+    hit: 'Önbellekten sağlandı'
+    miss: 'Hesaplandı ve ardından önbelleğe alındı'
+    none: 'Önbellekte yok'
 
 vi:
   dimension:
-    route: 'Tuyến đường hoặc công cụ'
+    route: 'Đường dẫn hoặc công cụ'
     client: 'Người gọi'
     status: 'Trạng thái'
     cache: 'Bộ nhớ đệm'
-  anonymous: 'Người ẩn danh'
+  anonymous: 'Ẩn danh'
   cache:
-    hit: 'Đã trả lời từ bộ nhớ đệm'
-    miss: 'Đã tính toán, sau đó lưu vào bộ nhớ đệm'
-    none: 'Không được lưu vào bộ nhớ đệm'
+    hit: 'Được phục vụ từ bộ nhớ cache'
+    miss: 'Được tính toán, sau đó được lưu vào bộ nhớ cache'
+    none: 'Ngoài bộ nhớ cache'
 
 id:
   dimension:
     route: 'Rute atau alat'
-    client: Penelepon
+    client: Penggilan
     status: Status
     cache: Cache
-  anonymous: SAMA
+  anonymous: Anonym
   cache:
-    hit: 'Dijawab dari cache'
-    miss: 'Dihitung, kemudian disimpan dalam cache'
-    none: 'Tidak disimpan dalam cache'
+    hit: 'Disajikan dari cache'
+    miss: 'Dihitung, lalu disimpan di cache'
+    none: 'Tidak dari cache'
 
 nl:
   dimension:
-    route: 'Route of hulpmiddel'
+    route: 'Route of tool'
     client: Beller
     status: Status
     cache: Cache
   anonymous: Anoniem
   cache:
-    hit: 'Beantwoord vanuit de cache'
-    miss: 'Berekend en vervolgens gecached'
-    none: 'Niet gecached'
+    hit: 'Geleverd vanuit de cache'
+    miss: 'Berekend en vervolgens in de cache opgeslagen'
+    none: 'Buiten cache'

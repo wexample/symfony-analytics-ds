@@ -31,7 +31,7 @@ zh:
   busiest_label: 本小时最活跃的机器人
   busiest_none: 本小时没有机器人
   api_label: 过去一小时的API调用
-  api_limited: '%count% 速率限制'
+  api_limited: '%count% 上限'
   pages: 页
 
 ar:
@@ -42,8 +42,8 @@ ar:
   hour_yesterday: '%count% أمس في الوقت نفسه'
   busiest_label: 'الروبوت الأكثر نشاطًا هذه الساعة'
   busiest_none: 'لا يوجد روبوت هذه الساعة'
-  api_label: 'المكالمات إلى واجهة البرمجة في الساعة الأخيرة'
-  api_limited: 'محدود بمعدل %count%'
+  api_label: 'طلبات API في الساعة الأخيرة'
+  api_limited: '%count% محدودة'
   pages: صفحات
 
 hi:
@@ -54,8 +54,8 @@ hi:
   hour_yesterday: 'कल इसी समय %count%'
   busiest_label: 'इस घंटे का सबसे सक्रिय रोबोट'
   busiest_none: 'इस घंटे कोई रोबोट नहीं'
-  api_label: 'पिछले घंटे में एपीआई के लिए कॉल'
-  api_limited: '%count% दर सीमित'
+  api_label: 'पिछले घंटे में API कॉल'
+  api_limited: '%count% सीमित'
   pages: पेज
 
 he:
@@ -66,8 +66,8 @@ he:
   hour_yesterday: '%count% אתמול באותה שעה'
   busiest_label: 'הרובוט הפעיל ביותר בשעה זו'
   busiest_none: 'אין רובוט בשעה זו'
-  api_label: 'שיחות ל-API בשעה האחרונה'
-  api_limited: '%count% מוגבל בקצב'
+  api_label: 'קריאות API בשעה האחרונה'
+  api_limited: '%count% מוגבלות'
   pages: דפים
 
 fa:
@@ -78,8 +78,8 @@ fa:
   hour_yesterday: '%count% دیروز در همین ساعت'
   busiest_label: 'فعال‌ترین ربات این ساعت'
   busiest_none: 'هیچ رباتی در این ساعت'
-  api_label: 'تماس ها به api در آخرین ساعت'
-  api_limited: '%count% محدودیت نرخ'
+  api_label: 'تماس‌های API در ساعت گذشته'
+  api_limited: '%count% محدود شده'
   pages: صفحه
 
 ur:
@@ -90,8 +90,8 @@ ur:
   hour_yesterday: 'کل اسی وقت %count%'
   busiest_label: 'اس گھنٹے کا سب سے فعال روبوٹ'
   busiest_none: 'اس گھنٹے کوئی روبوٹ نہیں'
-  api_label: 'پچھلے ایک گھنٹے میں api پر کالز'
-  api_limited: '%count% کی شرح محدود'
+  api_label: 'گزشتہ گھنٹے میں API کالز'
+  api_limited: '%count% محدود'
   pages: صفحات
 
 ja:
@@ -103,7 +103,7 @@ ja:
   busiest_label: この1時間で最も活発なロボット
   busiest_none: この1時間にロボットはいません
   api_label: 過去1時間のAPI呼び出し
-  api_limited: '%count% レート制限されています'
+  api_limited: '%count% 制限'
   pages: ページ
 
 ko:
@@ -114,8 +114,8 @@ ko:
   hour_yesterday: '어제 같은 시간 %count%'
   busiest_label: '이번 시간 가장 활발한 로봇'
   busiest_none: '이번 시간 로봇 없음'
-  api_label: '지난 한 시간 동안 API 호출'
-  api_limited: '%count% 비율 제한됨'
+  api_label: '지난 한 시간 동안의 API 호출'
+  api_limited: '%count% 제한됨'
   pages: 페이지
 
 bn:
@@ -126,8 +126,8 @@ bn:
   hour_yesterday: 'গতকাল একই সময়ে %count%'
   busiest_label: 'এই ঘণ্টার সবচেয়ে সক্রিয় রোবট'
   busiest_none: 'এই ঘণ্টায় কোনো রোবট নেই'
-  api_label: 'গত এক ঘন্টায় এপিতে কলসমূহ'
-  api_limited: '%count% রেট লিমিটেড'
+  api_label: 'গত এক ঘণ্টায় API কল'
+  api_limited: '%count% সীমাবদ্ধ'
   pages: পৃষ্ঠা
 
 th:
@@ -138,8 +138,8 @@ th:
   hour_yesterday: 'เมื่อวานเวลาเดียวกัน %count%'
   busiest_label: บอตที่ทำงานมากที่สุดในชั่วโมงนี้
   busiest_none: ไม่มีบอตในชั่วโมงนี้
-  api_label: 'การเรียกใช้ API ในชั่วโมงที่ผ่านมา'
-  api_limited: '%count% ถูกจำกัดอัตรา'
+  api_label: 'การเรียกใช้งาน API ในชั่วโมงที่ผ่านมา'
+  api_limited: '%count% จำกัด'
   pages: หน้า
 
 de:
@@ -150,8 +150,8 @@ de:
   hour_yesterday: '%count% gestern zur gleichen Zeit'
   busiest_label: 'Aktivster Roboter dieser Stunde'
   busiest_none: 'Kein Roboter in dieser Stunde'
-  api_label: 'Aufrufe der API in der letzten Stunde'
-  api_limited: '%count% drosselungsbedingt'
+  api_label: 'API-Aufrufe in der letzten Stunde'
+  api_limited: '%count% begrenzt'
   pages: Seiten
 
 fi:
@@ -162,7 +162,7 @@ fi:
   hour_yesterday: '%count% eilen samaan aikaan'
   busiest_label: 'Tämän tunnin aktiivisin robotti'
   busiest_none: 'Ei robotteja tällä tunnilla'
-  api_label: 'Viimeisen tunnin API-kutsut'
+  api_label: 'API-kutsut viimeisen tunnin aikana'
   api_limited: '%count% rajoitettu'
   pages: sivua
 
@@ -174,8 +174,8 @@ ru:
   hour_yesterday: '%count% вчера в это же время'
   busiest_label: 'Самый активный робот этого часа'
   busiest_none: 'Нет роботов в этот час'
-  api_label: 'Вызовы к API за последний час'
-  api_limited: '%count% ограничение по скорости'
+  api_label: 'API вызовы за последний час'
+  api_limited: '%count% ограничены'
   pages: стр.
 
 pl:
@@ -186,8 +186,8 @@ pl:
   hour_yesterday: '%count% wczoraj o tej samej porze'
   busiest_label: 'Najaktywniejszy robot tej godziny'
   busiest_none: 'Brak robotów w tej godzinie'
-  api_label: 'Wywołania do api w ostatniej godzinie'
-  api_limited: '%count% ograniczenie prędkości'
+  api_label: 'Wywołania API w ostatniej godzinie'
+  api_limited: '%count% ograniczone'
   pages: stron
 
 es:
@@ -198,8 +198,8 @@ es:
   hour_yesterday: '%count% ayer a la misma hora'
   busiest_label: 'Robot más activo de la hora'
   busiest_none: 'Ningún robot esta hora'
-  api_label: 'Llamadas a la api en la última hora'
-  api_limited: '%count% limitado por la tasa'
+  api_label: 'Llamadas a la API en la última hora'
+  api_limited: '%count% limitados'
   pages: páginas
 
 it:
@@ -210,8 +210,8 @@ it:
   hour_yesterday: '%count% ieri alla stessa ora'
   busiest_label: "Robot più attivo dell'ora"
   busiest_none: "Nessun robot in quest'ora"
-  api_label: "Chiamate all'api nell'ultima ora"
-  api_limited: '%count% limitato'
+  api_label: "Chiamate API nell'ultima ora"
+  api_limited: '%count% limitate'
   pages: pagine
 
 pt_BR:
@@ -222,8 +222,8 @@ pt_BR:
   hour_yesterday: '%count% ontem no mesmo horário'
   busiest_label: 'Robô mais ativo da hora'
   busiest_none: 'Nenhum robô nesta hora'
-  api_label: 'Chamadas para a api na última hora'
-  api_limited: '%count% limitado por taxa'
+  api_label: 'Chamadas à API na última hora'
+  api_limited: '%count% limitadas'
   pages: páginas
 
 tr:
@@ -234,8 +234,8 @@ tr:
   hour_yesterday: 'Dün aynı saatte %count%'
   busiest_label: 'Bu saatin en etkin robotu'
   busiest_none: 'Bu saat robot yok'
-  api_label: 'Son bir saatteki api çağrıları'
-  api_limited: '%count% oran sınırlı'
+  api_label: 'Son saat içindeki API çağrıları'
+  api_limited: '%count% sınırlı'
   pages: sayfa
 
 vi:
@@ -246,8 +246,8 @@ vi:
   hour_yesterday: '%count% hôm qua cùng giờ'
   busiest_label: 'Robot hoạt động nhiều nhất giờ này'
   busiest_none: 'Không có robot trong giờ này'
-  api_label: 'Các cuộc gọi đến api trong giờ qua'
-  api_limited: '%count% bị giới hạn tốc độ'
+  api_label: 'Cuộc gọi API trong giờ qua'
+  api_limited: '%count% bị giới hạn'
   pages: trang
 
 id:
@@ -258,8 +258,8 @@ id:
   hour_yesterday: '%count% kemarin pada jam yang sama'
   busiest_label: 'Robot paling aktif jam ini'
   busiest_none: 'Tidak ada robot jam ini'
-  api_label: 'Panggilan ke API dalam satu jam terakhir'
-  api_limited: '%count% dibatasi kecepatan'
+  api_label: 'Panggilan API dalam satu jam terakhir'
+  api_limited: '%count% dibatasi'
   pages: halaman
 
 nl:
@@ -270,6 +270,6 @@ nl:
   hour_yesterday: '%count% gisteren rond dezelfde tijd'
   busiest_label: 'Actiefste robot van dit uur'
   busiest_none: 'Geen robot dit uur'
-  api_label: 'Aanroepen van de api in het laatste uur'
-  api_limited: '%count% snelheid beperkt'
+  api_label: 'API-aanroepen in het laatste uur'
+  api_limited: '%count% beperkt'
   pages: "pagina's"

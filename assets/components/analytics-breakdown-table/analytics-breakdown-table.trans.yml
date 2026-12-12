@@ -70,20 +70,20 @@ zh:
     robot: 机器人
   robot:
     other: 其他机器人
-    cadence: 阅读速度对人来说太快了
-    burst: 分段读取
-    headers: 没有浏览器头信息
+    cadence: 阅读速度太快，无法理解
+    burst: 突发阅读
+    headers: 没有浏览器头部
   source:
-    direct: 直接
+    direct: 直接访问
     search: 搜索引擎
     social: 社交网络
-    ai: AI助手
+    ai: 人工智能助手
     referral: 其他网站
     campaign: 活动
   device:
     desktop: 电脑
     mobile: 手机
-    tablet: 平板
+    tablet: 平板电脑
 
 ar:
   dimension:
@@ -91,7 +91,7 @@ ar:
     route: المسار
     source: مصدر
     referrer: الموقع
-    search_engine: 'محرك البحث أو المساعد'
+    search_engine: 'محرك أو مساعد'
     keyword: 'كلمة مفتاحية'
     campaign: حملة
     country: بلد
@@ -99,12 +99,12 @@ ar:
     robot: روبوت
   robot:
     other: 'روبوتات أخرى'
-    cadence: 'يقرأ بسرعة كبيرة بالنسبة لشخص'
-    burst: 'القراءة في دفعات'
-    headers: 'لا توجد رؤوس متصفح'
+    cadence: 'قراءة سريعة جدًا لشخص'
+    burst: 'قراءة متسارعة'
+    headers: 'بدون رؤوس المتصفح'
   source:
-    direct: مباشر
-    search: 'محرك البحث'
+    direct: 'وصول مباشر'
+    search: 'محرك بحث'
     social: 'شبكة اجتماعية'
     ai: 'مساعد ذكي'
     referral: 'موقع آخر'
@@ -112,7 +112,7 @@ ar:
   device:
     desktop: حاسوب
     mobile: هاتف
-    tablet: 'جهاز لوحي'
+    tablet: لوحي
 
 hi:
   dimension:
@@ -120,7 +120,7 @@ hi:
     route: रूट
     source: स्रोत
     referrer: साइट
-    search_engine: 'इंजन या सहायक'
+    search_engine: 'मोटर या सहायक'
     keyword: कीवर्ड
     campaign: अभियान
     country: देश
@@ -128,14 +128,14 @@ hi:
     robot: रोबोट
   robot:
     other: 'अन्य रोबोट'
-    cadence: 'किसी व्यक्ति के लिए बहुत तेजी से पढ़ना'
-    burst: 'टुकड़ों में पढ़ना'
-    headers: 'कोई ब्राउज़र हेडर नहीं'
+    cadence: 'व्यक्ति के लिए बहुत तेज़ पढ़ना'
+    burst: 'बर्स्ट पढ़ना'
+    headers: 'ब्राउज़र हेडर के बिना'
   source:
-    direct: प्रत्यक्ष
+    direct: 'प्रत्यक्ष पहुंच'
     search: 'सर्च इंजन'
     social: 'सोशल नेटवर्क'
-    ai: 'एआई सहायक'
+    ai: 'आईए सहायक'
     referral: 'अन्य साइट'
     campaign: अभियान
   device:
@@ -149,7 +149,7 @@ he:
     route: נתיב
     source: מקור
     referrer: אתר
-    search_engine: 'מנוע חיפוש או עוזר'
+    search_engine: 'מנוע או עוזר'
     keyword: 'מילת מפתח'
     campaign: קמפיין
     country: מדינה
@@ -157,14 +157,14 @@ he:
     robot: רובוט
   robot:
     other: 'רובוטים אחרים'
-    cadence: 'קורא מהר מדי לבן אדם'
-    burst: 'קריאה בקצבים'
-    headers: 'אין כותרות דפדפן'
+    cadence: 'קריאה מהירה מדי עבור אדם'
+    burst: 'קריאה בבת אחת'
+    headers: 'ללא כותרות דפדפן'
   source:
-    direct: ישיר
+    direct: 'גישה ישירה'
     search: 'מנוע חיפוש'
     social: 'רשת חברתית'
-    ai: 'עוזר חכם'
+    ai: 'עוזר בינה מלאכותית'
     referral: 'אתר אחר'
     campaign: קמפיין
   device:
@@ -178,19 +178,19 @@ fa:
     route: مسیر
     source: منبع
     referrer: سایت
-    search_engine: 'موتور جستجو یا دستیار'
+    search_engine: 'موتور یا دستیار'
     keyword: 'کلمه کلیدی'
     campaign: کمپین
     country: کشور
     device: دستگاه
     robot: ربات
   robot:
-    other: 'ربات‌های دیگر'
-    cadence: 'سرعت خواندن بیش از حد برای یک فرد'
-    burst: 'خواندن به صورت دسته‌ای'
+    other: 'سایر ربات‌ها'
+    cadence: 'خواندن خیلی سریع برای یک فرد'
+    burst: 'خواندن به صورت متوالی'
     headers: 'بدون هدرهای مرورگر'
   source:
-    direct: مستقیم
+    direct: 'دسترسی مستقیم'
     search: 'موتور جستجو'
     social: 'شبکه اجتماعی'
     ai: 'دستیار هوش مصنوعی'
@@ -207,7 +207,7 @@ ur:
     route: روٹ
     source: ماخذ
     referrer: سائٹ
-    search_engine: 'انجن یا مددگار'
+    search_engine: 'موتور یا اسسٹنٹ'
     keyword: 'کی ورڈ'
     campaign: مہم
     country: ملک
@@ -215,19 +215,19 @@ ur:
     robot: روبوٹ
   robot:
     other: 'دیگر روبوٹ'
-    cadence: 'انسان کے لیے بہت تیزی سے پڑھنا'
+    cadence: 'انسان کے لیے بہت تیز پڑھنا'
     burst: 'بھرپور پڑھنا'
-    headers: 'کوئی براؤزر ہیڈرز نہیں'
+    headers: 'بغیر براؤزر کے ہیڈرز'
   source:
-    direct: 'براہ راست'
-    search: 'تلاش انجن'
+    direct: 'براہ راست رسائی'
+    search: 'تلاش کا انجن'
     social: 'سوشل نیٹ ورک'
-    ai: 'AI مددگار'
+    ai: 'AI اسسٹنٹ'
     referral: 'دیگر سائٹ'
     campaign: مہم
   device:
     desktop: کمپیوٹر
-    mobile: فون
+    mobile: 'موبائل فون'
     tablet: ٹیبلٹ
 
 ja:
@@ -243,12 +243,12 @@ ja:
     device: デバイス
     robot: ロボット
   robot:
-    other: 他のロボット
-    cadence: 人には速すぎる読み方
-    burst: バースト読み込み
+    other: その他のロボット
+    cadence: 人間には速すぎる再生
+    burst: バースト再生
     headers: ブラウザヘッダーなし
   source:
-    direct: 直接
+    direct: 直接アクセス
     search: 検索エンジン
     social: ソーシャルネットワーク
     ai: AIアシスタント
@@ -274,10 +274,10 @@ ko:
   robot:
     other: '기타 로봇'
     cadence: '사람이 읽기에는 너무 빠른 속도'
-    burst: '짧게 읽기'
+    burst: '일괄 읽기'
     headers: '브라우저 헤더 없음'
   source:
-    direct: 직접
+    direct: '직접 접근'
     search: '검색 엔진'
     social: '소셜 네트워크'
     ai: 'AI 도우미'
@@ -285,7 +285,7 @@ ko:
     campaign: 캠페인
   device:
     desktop: 컴퓨터
-    mobile: 휴대폰
+    mobile: 전화기
     tablet: 태블릿
 
 bn:
@@ -294,27 +294,27 @@ bn:
     route: রুট
     source: সূত্র
     referrer: সাইট
-    search_engine: 'এঞ্জিন বা সহকারী'
-    keyword: কিওয়ার্ড
-    campaign: অভিযান
+    search_engine: 'মোটর বা সহকারী'
+    keyword: কীওয়ার্ড
+    campaign: প্রচার
     country: দেশ
     device: যন্ত্র
     robot: রোবট
   robot:
     other: 'অন্যান্য রোবট'
-    cadence: 'মানুষের জন্য খুব দ্রুত পড়া'
-    burst: 'সংক্ষিপ্তভাবে পড়া'
-    headers: 'কোন ব্রাউজার হেডার নেই'
+    cadence: 'একজন মানুষের জন্য খুব দ্রুত পড়া'
+    burst: 'ব্রাস্ট পড়া'
+    headers: 'নেভিগেটর হেডার নেই'
   source:
-    direct: সরাসরি
-    search: 'সার্চ ইঞ্জিন'
+    direct: 'সোজা প্রবেশ'
+    search: 'অনুসন্ধান ইঞ্জিন'
     social: 'সামাজিক নেটওয়ার্ক'
-    ai: 'এআই সহকারী'
+    ai: 'IA সহকারী'
     referral: 'অন্যান্য সাইট'
-    campaign: অভিযান
+    campaign: প্রচার
   device:
     desktop: কম্পিউটার
-    mobile: ফোন
+    mobile: 'মোবাইল ফোন'
     tablet: ট্যাবলেট
 
 th:
@@ -324,7 +324,7 @@ th:
     source: แหล่งที่มา
     referrer: เว็บไซต์
     search_engine: เครื่องมือค้นหาหรือผู้ช่วย
-    keyword: คีย์เวิร์ด
+    keyword: คำหลัก
     campaign: แคมเปญ
     country: ประเทศ
     device: อุปกรณ์
@@ -332,12 +332,12 @@ th:
   robot:
     other: หุ่นยนต์อื่นๆ
     cadence: อ่านเร็วเกินไปสำหรับคน
-    burst: อ่านแบบพุ่ง
+    burst: การอ่านแบบพุ่ง
     headers: ไม่มีส่วนหัวของเบราว์เซอร์
   source:
-    direct: ตรง
+    direct: การเข้าถึงโดยตรง
     search: เครื่องมือค้นหา
-    social: เครือข่ายสังคม
+    social: โซเชียลมีเดีย
     ai: 'ผู้ช่วย AI'
     referral: เว็บไซต์อื่น
     campaign: แคมเปญ
@@ -360,11 +360,11 @@ de:
     robot: Robot
   robot:
     other: 'Andere Roboter'
-    cadence: 'Zu schnell für eine Person lesen'
-    burst: 'In kurzen Abschnitten lesen'
-    headers: 'Keine Browser-Header'
+    cadence: 'Zu schnelle Wiedergabe für eine Person'
+    burst: Burst-Wiedergabe
+    headers: 'Ohne Browser-Header'
   source:
-    direct: Direkt
+    direct: 'Direkter Zugriff'
     search: Suchmaschine
     social: 'Soziales Netzwerk'
     ai: KI-Assistent
@@ -389,14 +389,14 @@ fi:
     robot: Robotti
   robot:
     other: 'Muut robotit'
-    cadence: 'Lukeminen liian nopeasti ihmiselle'
-    burst: 'Lukeminen erissä'
-    headers: 'Ei selainotsikoita'
+    cadence: 'Luku liian nopea ihmiselle'
+    burst: Purskeluku
+    headers: 'Ilman selainotsikoita'
   source:
-    direct: Suora
+    direct: 'Suora pääsy'
     search: Hakukone
     social: 'Sosiaalinen verkosto'
-    ai: AI-avustaja
+    ai: IA-avustaja
     referral: 'Muu sivusto'
     campaign: Kampanja
   device:
@@ -410,7 +410,7 @@ ru:
     route: Маршрут
     source: Источник
     referrer: Сайт
-    search_engine: 'Поисковая система или помощник'
+    search_engine: 'Поисковая система или ассистент'
     keyword: 'Ключевое слово'
     campaign: Кампания
     country: Страна
@@ -418,14 +418,14 @@ ru:
     robot: Робот
   robot:
     other: 'Другие роботы'
-    cadence: 'Чтение слишком быстро для человека'
-    burst: 'Чтение порциями'
-    headers: 'Нет заголовков браузера'
+    cadence: 'Слишком быстрая скорость чтения для человека'
+    burst: 'Потоковое чтение'
+    headers: 'Без заголовков браузера'
   source:
-    direct: Прямой
+    direct: 'Прямой доступ'
     search: 'Поисковая система'
     social: 'Социальная сеть'
-    ai: 'AI помощник'
+    ai: 'AI ассистент'
     referral: 'Другой сайт'
     campaign: Кампания
   device:
@@ -439,7 +439,7 @@ pl:
     route: Trasa
     source: Źródło
     referrer: 'Strona odsyłająca'
-    search_engine: 'Silnik wyszukiwania lub asystent'
+    search_engine: 'Silnik lub asystent'
     keyword: 'Słowo kluczowe'
     campaign: Kampania
     country: Kraj
@@ -447,18 +447,18 @@ pl:
     robot: Robot
   robot:
     other: 'Inne roboty'
-    cadence: 'Czytanie za szybko dla człowieka'
-    burst: 'Czytanie w seriach'
-    headers: 'Brak nagłówków przeglądarki'
+    cadence: 'Zbyt szybkie odtwarzanie dla człowieka'
+    burst: 'Odtwarzanie w serii'
+    headers: 'Bez nagłówków przeglądarki'
   source:
-    direct: Bezpośrednio
+    direct: 'Dostęp bezpośredni'
     search: Wyszukiwarka
     social: 'Sieć społecznościowa'
     ai: 'Asystent AI'
     referral: 'Inna strona'
     campaign: Kampania
   device:
-    desktop: Komputer
+    desktop: 'Komputer stacjonarny'
     mobile: Telefon
     tablet: Tablet
 
@@ -476,18 +476,18 @@ es:
     robot: Robot
   robot:
     other: 'Otros robots'
-    cadence: 'Leyendo demasiado rápido para una persona'
-    burst: 'Lectura en ráfagas'
-    headers: 'Sin encabezados del navegador'
+    cadence: 'Lectura demasiado rápida para una persona'
+    burst: 'Lectura en ráfaga'
+    headers: 'Sin encabezados de navegador'
   source:
-    direct: Directo
+    direct: 'Acceso directo'
     search: 'Motor de búsqueda'
     social: 'Red social'
-    ai: 'Asistente de IA'
+    ai: 'Asistente IA'
     referral: 'Otro sitio'
     campaign: Campaña
   device:
-    desktop: Computadora
+    desktop: Ordenador
     mobile: Teléfono
     tablet: Tableta
 
@@ -505,14 +505,14 @@ it:
     robot: Robot
   robot:
     other: 'Altri robot'
-    cadence: 'Leggendo troppo velocemente per una persona'
-    burst: 'Lettura a scatti'
-    headers: 'Nessuna intestazione del browser'
+    cadence: 'Lettura troppo veloce per una persona'
+    burst: 'Lettura a raffica'
+    headers: 'Senza intestazioni del browser'
   source:
-    direct: Diretto
+    direct: 'Accesso diretto'
     search: 'Motore di ricerca'
     social: 'Rete sociale'
-    ai: 'Assistente AI'
+    ai: 'Assistente IA'
     referral: 'Altro sito'
     campaign: Campagna
   device:
@@ -526,7 +526,7 @@ pt_BR:
     route: Rota
     source: Fonte
     referrer: Site
-    search_engine: 'Motor de busca ou assistente'
+    search_engine: 'Motor ou assistente'
     keyword: Palavra-chave
     campaign: Campanha
     country: País
@@ -534,14 +534,14 @@ pt_BR:
     robot: Robô
   robot:
     other: 'Outros robôs'
-    cadence: 'Lendo muito rápido para uma pessoa'
-    burst: 'Leitura em intervalos'
-    headers: 'Sem cabeçalhos do navegador'
+    cadence: 'Leitura muito rápida para uma pessoa'
+    burst: 'Leitura em rajada'
+    headers: 'Sem cabeçalhos de navegador'
   source:
-    direct: Direto
+    direct: 'Acesso direto'
     search: 'Motor de busca'
     social: 'Rede social'
-    ai: 'Assistente de IA'
+    ai: 'Assistente IA'
     referral: 'Outro site'
     campaign: Campanha
   device:
@@ -555,7 +555,7 @@ tr:
     route: Rota
     source: Kaynak
     referrer: Site
-    search_engine: 'Arama motoru veya asistan'
+    search_engine: 'Motor veya asistan'
     keyword: 'Anahtar kelime'
     campaign: Kampanya
     country: Ülke
@@ -564,10 +564,10 @@ tr:
   robot:
     other: 'Diğer robotlar'
     cadence: 'Bir kişi için çok hızlı okuma'
-    burst: 'Patlayarak okuma'
-    headers: 'Tarayıcı başlığı yok'
+    burst: 'Patlama okuma'
+    headers: 'Tarayıcı başlığı olmadan'
   source:
-    direct: Doğrudan
+    direct: 'Doğrudan erişim'
     search: 'Arama motoru'
     social: 'Sosyal ağ'
     ai: 'Yapay zeka asistanı'
@@ -584,7 +584,7 @@ vi:
     route: Tuyến
     source: Nguồn
     referrer: 'Trang web'
-    search_engine: 'Công cụ tìm kiếm hoặc trợ lý'
+    search_engine: 'Công cụ hoặc trợ lý'
     keyword: 'Từ khóa'
     campaign: 'Chiến dịch'
     country: 'Quốc gia'
@@ -592,11 +592,11 @@ vi:
     robot: Robot
   robot:
     other: 'Các robot khác'
-    cadence: 'Đọc quá nhanh đối với một người'
-    burst: 'Đọc theo từng đoạn'
+    cadence: 'Đọc quá nhanh cho một người'
+    burst: 'Đọc theo cụm'
     headers: 'Không có tiêu đề trình duyệt'
   source:
-    direct: 'Trực tiếp'
+    direct: 'Truy cập trực tiếp'
     search: 'Công cụ tìm kiếm'
     social: 'Mạng xã hội'
     ai: 'Trợ lý AI'
@@ -613,7 +613,7 @@ id:
     route: Rute
     source: Sumber
     referrer: Situs
-    search_engine: 'Mesin pencari atau asisten'
+    search_engine: 'Mesin atau asisten pencari'
     keyword: 'Kata kunci'
     campaign: Kampanye
     country: Negara
@@ -621,13 +621,13 @@ id:
     robot: Robot
   robot:
     other: 'Robot lain'
-    cadence: 'Membaca terlalu cepat untuk seseorang'
-    burst: 'Membaca dalam jeda'
-    headers: 'Tidak ada header browser'
+    cadence: 'Pembacaan terlalu cepat untuk manusia'
+    burst: 'Pembacaan cepat'
+    headers: 'Tanpa header browser'
   source:
-    direct: Langsung
+    direct: 'Akses langsung'
     search: 'Mesin pencari'
-    social: 'Jaringan sosial'
+    social: 'Media sosial'
     ai: 'Asisten AI'
     referral: 'Situs lain'
     campaign: Kampanye
@@ -650,13 +650,13 @@ nl:
     robot: Robot
   robot:
     other: 'Andere robots'
-    cadence: 'Te snel lezen voor een persoon'
-    burst: 'In stukken lezen'
-    headers: 'Geen browserheaders'
+    cadence: 'Te snelle weergave voor een persoon'
+    burst: Burstweergave
+    headers: 'Zonder browserheaders'
   source:
-    direct: Direct
+    direct: 'Directe toegang'
     search: Zoekmachine
-    social: 'Sociale netwerken'
+    social: 'Sociaal netwerk'
     ai: AI-assistent
     referral: 'Andere site'
     campaign: Campagne
