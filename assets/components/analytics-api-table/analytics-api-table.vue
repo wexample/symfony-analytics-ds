@@ -17,6 +17,12 @@ export default {
   template: '#vue-template-wexample-symfony-analytics-ds-bundle-components-analytics-api-table-analytics-api-table',
 
   props: {
+    // Read once it is seen (AbstractEntityCollectionVueMixin): a dashboard
+    // computes only what is looked at.
+    lazy: {
+      type: Boolean,
+      default: true
+    },
     dimension: {
       type: String,
       required: true
@@ -33,18 +39,19 @@ export default {
     };
   },
 
-  mounted() {
-    this.forgetPeriod = periodFollow((period) => {
-      this.period = period;
-      this.refreshEntitiesCollection();
-    });
-  },
-
   beforeUnmount() {
     this.forgetPeriod?.();
   },
 
   methods: {
+    // Read at each period the page's period-nav says, the first included.
+    startCollection() {
+      this.forgetPeriod = periodFollow((period) => {
+        this.period = period;
+        this.refreshEntitiesCollection();
+      });
+    },
+
     getEntityClass() {
       return AnalyticsApiBreakdown;
     },

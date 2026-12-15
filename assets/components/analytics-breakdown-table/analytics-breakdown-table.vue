@@ -21,6 +21,12 @@ export default {
   template: '#vue-template-wexample-symfony-analytics-ds-bundle-components-analytics-breakdown-table-analytics-breakdown-table',
 
   props: {
+    // Read once it is seen (AbstractEntityCollectionVueMixin): a dashboard
+    // computes only what is looked at.
+    lazy: {
+      type: Boolean,
+      default: true
+    },
     dimension: {
       type: String,
       required: true
@@ -45,26 +51,28 @@ export default {
     };
   },
 
-  mounted() {
-    if (!this.audience) {
-      this.forgetAudience = analyticsAudienceFollow((audience) => {
-        this.audienceFollowed = audience;
-        this.refreshEntitiesCollection();
-      });
-    }
-
-    this.forgetPeriod = periodFollow((period) => {
-      this.period = period;
-      this.refreshEntitiesCollection();
-    });
-  },
-
   beforeUnmount() {
     this.forgetAudience?.();
     this.forgetPeriod?.();
   },
 
   methods: {
+    // Read at each period the page's period-nav says, and at each audience
+    // its audience-nav says unless it is given one — the first included.
+    startCollection() {
+      if (!this.audience) {
+        this.forgetAudience = analyticsAudienceFollow((audience) => {
+          this.audienceFollowed = audience;
+          this.refreshEntitiesCollection();
+        });
+      }
+
+      this.forgetPeriod = periodFollow((period) => {
+        this.period = period;
+        this.refreshEntitiesCollection();
+      });
+    },
+
     getEntityClass() {
       return AnalyticsBreakdown;
     },

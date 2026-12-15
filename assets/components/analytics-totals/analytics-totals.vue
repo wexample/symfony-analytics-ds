@@ -2,6 +2,7 @@
 import AbstractEntityManipulatorVueMixin from '@wexample/symfony-design-system/js/Vue/AbstractEntityManipulatorVueMixin';
 import AnalyticsBreakdown from '@wexample/symfony-analytics/Entity/AnalyticsBreakdown';
 import { periodFollow } from '@wexample/symfony-design-system/js/Helper/PeriodHelper';
+import { visibilityWait } from '@wexample/symfony-loader/js/Helper/VisibilityHelper';
 import { analyticsAudienceFollow } from '../../js/Helper/AnalyticsAudienceHelper';
 
 const METRIC = 'WexampleSymfonyAnalyticsBundle.common.analytics::metric.';
@@ -37,18 +38,22 @@ export default {
     }
   },
 
+  // Read once it is seen: a dashboard computes only what is looked at.
   mounted() {
-    this.forgetAudience = analyticsAudienceFollow((audience) => {
-      this.audience = audience;
-      this.read();
-    });
-    this.forgetPeriod = periodFollow((period) => {
-      this.period = period;
-      this.read();
+    this.forgetSeen = visibilityWait(this.$el, () => {
+      this.forgetAudience = analyticsAudienceFollow((audience) => {
+        this.audience = audience;
+        this.read();
+      });
+      this.forgetPeriod = periodFollow((period) => {
+        this.period = period;
+        this.read();
+      });
     });
   },
 
   beforeUnmount() {
+    this.forgetSeen?.();
     this.forgetAudience?.();
     this.forgetPeriod?.();
   },
