@@ -1,6 +1,6 @@
 # symfony-analytics-ds
 
-Version: 6.0.0
+Version: 6.0.1
 
 Design-system screens of symfony-analytics: the audience of the site over a period, for its administrator
 
