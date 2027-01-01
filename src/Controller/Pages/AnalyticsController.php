@@ -4,9 +4,10 @@ namespace Wexample\SymfonyAnalyticsDs\Controller\Pages;
 
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
+use Symfony\Component\Security\Http\Attribute\IsGranted;
 use Wexample\SymfonyAnalytics\Enum\AnalyticsAudience;
 use Wexample\SymfonyAnalytics\Enum\AnalyticsDimension;
-use Wexample\SymfonyAnalytics\Service\AnalyticsAccessService;
+use Wexample\SymfonyAnalytics\Security\AnalyticsAccessVoter;
 use Wexample\SymfonyAnalytics\Service\AnalyticsApiStatsService;
 use Wexample\SymfonyAnalytics\Service\AnalyticsStatsService;
 use Wexample\SymfonyAnalytics\Service\AnalyticsStorageService;
@@ -17,6 +18,7 @@ use Wexample\SymfonyAnalytics\Service\ChartPoint\AnalyticsCountriesChartPointPro
 use Wexample\SymfonyAnalytics\Service\ChartPoint\AnalyticsTodayChartPointProvider;
 use Wexample\SymfonyAnalytics\Service\ChartPoint\AnalyticsTrafficChartPointProvider;
 use Wexample\SymfonyAnalyticsDs\Traits\SymfonyAnalyticsDsBundleClassTrait;
+use Wexample\SymfonyDesignSystem\Attribute\MenuItem;
 use Wexample\SymfonyLoader\Controller\AbstractPagesController;
 
 /**
@@ -29,6 +31,7 @@ use Wexample\SymfonyLoader\Controller\AbstractPagesController;
  * reads it again when it changes. The holders of symfony-analytics' `access_role`.
  */
 #[Route(path: '/analytics/', name: 'analytics_')]
+#[IsGranted(AnalyticsAccessVoter::ATTRIBUTE)]
 final class AnalyticsController extends AbstractPagesController
 {
     use SymfonyAnalyticsDsBundleClassTrait;
@@ -36,15 +39,13 @@ final class AnalyticsController extends AbstractPagesController
     final public const string ROUTE_INDEX = 'analytics_index';
 
     #[Route(path: '', name: 'index')]
+    #[MenuItem(MenuItem::GROUP_ADMIN, 30)]
     public function index(
-        AnalyticsAccessService $access,
         AnalyticsStatsService $stats,
         AnalyticsStorageService $storage,
         AnalyticsTodayService $today,
         AnalyticsApiStatsService $api,
     ): Response {
-        $access->denyUnlessGranted();
-
         $sizes = $storage->getSizes();
 
         return $this->renderPage('index', [
